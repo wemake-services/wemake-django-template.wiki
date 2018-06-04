@@ -9,5 +9,5 @@ If you are using this template, please, add yourself or your company in this lis
 
 ## Individuals 
 
-- Nikita Sobolev ([@sobolevn](github.com/sobolevn))
-- Alexandr Sinichkin ([@AlwxSin](github.com/AlwxSin))
+- Nikita Sobolev ([@sobolevn](https://github.com/sobolevn))
+- Alexandr Sinichkin ([@AlwxSin](https://github.com/AlwxSin))
