@@ -12,3 +12,4 @@ If you are using this template, please, add yourself or your company in this lis
 - Nikita Sobolev ([@sobolevn](https://github.com/sobolevn))
 - Alexandr Sinichkin ([@AlwxSin](https://github.com/AlwxSin))
 - Nikolay Yurin ([@unatt](https://github.com/unatt))
+- Dmytro Litviniv ([@DmytroLitvinov](https://github.com/DmytroLitvinov))
