@@ -13,3 +13,4 @@ If you are using this template, please, add yourself or your company in this lis
 - Alexandr Sinichkin ([@AlwxSin](https://github.com/AlwxSin))
 - Nikolay Yurin ([@unatt](https://github.com/unatt))
 - Dmytro Litvinov ([@DmytroLitvinov](https://github.com/DmytroLitvinov))
+- Melis Nurlan, ([@NMelis](https://github.com/NMelis)), using a [custom fork with `drf`](https://github.com/NMelis/wemake-django-template)
