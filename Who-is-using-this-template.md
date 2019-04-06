@@ -7,6 +7,7 @@ If you are using this template, please, add yourself or your company in this lis
 - [wemake.services](https://github.com/wemake-services) - We craft web application using "[Repeatable Development Process](http://wemake.services/meta)".
 - [roscomsvoboda-org](https://github.com/roskomsvoboda-org) - Roskomsvoboda is a public project created to promote the ideas of freedom of information and self-regulation of the Internet industry. [Custom fork](https://github.com/roskomsvoboda-org/django-template).
 - [UseTech](https://usetech.ru/) - Software development for successfull business.
+- [Junte](https://www.junte.it/) - Software development from true geeks.
 
 
 ## Individuals 
