@@ -19,3 +19,4 @@ If you are using this template, please, add yourself or your company in this lis
 - Melis Nurlan, ([@NMelis](https://github.com/NMelis)), using a [custom fork with `drf`](https://github.com/NMelis/wemake-django-template)
 - Prasit Gebsaap ([@soap](https://github.com/soap))
 - Ilya Vinogradov ([@vnnp](https://github.com/vnnp))
+- Vitaly Velikodny ([@vvelikodny](https://github.com/vvelikodny))
