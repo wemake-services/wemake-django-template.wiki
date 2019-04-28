@@ -20,4 +20,5 @@ If you are using this template, please, add yourself or your company in this lis
 - Prasit Gebsaap ([@soap](https://github.com/soap))
 - Ilya Vinogradov ([@vnnp](https://github.com/vnnp))
 - Vitaly Velikodny ([@vvelikodny](https://github.com/vvelikodny))
+- baiju zhang ([@baiju zhang](https://github.com/zbjdonald)) 
 - qinglin xiao ([@qinglin xiao](https://github.com/xqlip))
