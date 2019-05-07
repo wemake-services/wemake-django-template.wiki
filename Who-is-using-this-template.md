@@ -22,3 +22,4 @@ If you are using this template, please, add yourself or your company in this lis
 - Vitaly Velikodny ([@vvelikodny](https://github.com/vvelikodny))
 - baiju zhang ([@baiju zhang](https://github.com/zbjdonald)) 
 - qinglin xiao ([@qinglin xiao](https://github.com/xqlip))
+- Muhammad Asif ([@masifofficial](https://github.com/masifofficial))
