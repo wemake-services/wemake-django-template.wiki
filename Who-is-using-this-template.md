@@ -25,3 +25,4 @@ If you are using this template, please, add yourself or your company in this lis
 - Muhammad Asif ([@masifofficial](https://github.com/masifofficial))
 - Pascal Chambon ([@pakal](https://github.com/pakal))
 - Noortheen Raja ([@jnoortheen](https://github.com/jnoortheen))
+- Asadov Ahmed ([@Zoxon470](https://github.com/Zoxon470))
