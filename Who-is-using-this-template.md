@@ -26,3 +26,4 @@ If you are using this template, please, add yourself or your company in this lis
 - Pascal Chambon ([@pakal](https://github.com/pakal))
 - Noortheen Raja ([@jnoortheen](https://github.com/jnoortheen))
 - Asadov Ahmed ([@Zoxon470](https://github.com/Zoxon470))
+- Alex Kiss ([@sysrex](https://github.com/sysrex))
