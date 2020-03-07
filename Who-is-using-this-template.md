@@ -13,6 +13,7 @@ If you are using this template, please, add yourself or your company in this lis
 
 ## Individuals 
 
+- Kirill Malev ([@Hiyorimi](https://github.com/Hiyorimi))
 - Nikita Sobolev ([@sobolevn](https://github.com/sobolevn))
 - Alexandr Sinichkin ([@AlwxSin](https://github.com/AlwxSin))
 - Nikolay Yurin ([@unatt](https://github.com/unatt))
