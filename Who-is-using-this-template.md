@@ -29,3 +29,4 @@ If you are using this template, please, add yourself or your company in this lis
 - Noortheen Raja ([@jnoortheen](https://github.com/jnoortheen))
 - Asadov Ahmed ([@Zoxon470](https://github.com/Zoxon470))
 - Alex Kiss ([@sysrex](https://github.com/sysrex))
+- Alexander Housetov ([@ahousetov15](https://github.com/ahousetov15))
