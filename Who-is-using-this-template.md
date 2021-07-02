@@ -9,7 +9,7 @@ If you are using this template, please, add yourself or your company in this lis
 - [UseTech](https://usetech.ru/) - Software development for successfull business.
 - [Junte](https://www.junte.it/) - Software development from true geeks.
 - [INNOVINATI](https://innovinati.com) - Software & Digital Services for SMEs in West Germany & Luxemburg.
-- [CARIKLINIK)(https://cariklinik.com) - Accessible Healthcare For Everyone 
+- [CARIKLINIK](https://cariklinik.com) - Accessible Healthcare For Everyone 
 
 
 ## Individuals 
