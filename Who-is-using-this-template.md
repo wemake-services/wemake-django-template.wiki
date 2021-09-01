@@ -32,3 +32,4 @@ If you are using this template, please, add yourself or your company in this lis
 - Alex Kiss ([@sysrex](https://github.com/sysrex))
 - Alexander Housetov ([@ahousetov15](https://github.com/ahousetov15))
 - Arjun Adhikari ([@theArjun](https://github.com/theArjun))
+- Alexander Perminov ([@SaPer663](https://github.com/SaPer663))
