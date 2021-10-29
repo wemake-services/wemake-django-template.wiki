@@ -1,1 +1,1 @@
-Roman Spiridonov (@speccy-rom)
+ 
