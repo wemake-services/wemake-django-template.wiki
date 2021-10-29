@@ -33,3 +33,4 @@ If you are using this template, please, add yourself or your company in this lis
 - Alexander Housetov ([@ahousetov15](https://github.com/ahousetov15))
 - Arjun Adhikari ([@theArjun](https://github.com/theArjun))
 - Alexander Perminov ([@SaPer663](https://github.com/SaPer663))
+- Roman Spiridonov ([@speccy-rom](https://github.com/speccy-rom))
