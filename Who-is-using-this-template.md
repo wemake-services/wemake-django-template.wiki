@@ -36,3 +36,4 @@ If you are using this template, please, add yourself or your company in this lis
 - Roman Spiridonov ([@speccy-rom](https://github.com/speccy-rom))
 - Himanshu Balasamanta ([@Himanshu-Balasamanta](https://github.com/Himanshu-Balasamanta))
 - Johan Kasselman ([@joesenova](https://github.com/joesenova))
+- Rishi Latchmepersad ([@rishil321](https://github.com/rishil321))
