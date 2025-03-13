@@ -10,6 +10,7 @@ If you are using this template, please, add yourself or your company in this lis
 - [Junte](https://www.junte.it/) - Software development from true geeks.
 - [INNOVINATI](https://innovinati.com) - Software & Digital Services for SMEs in West Germany & Luxemburg.
 - [CARIKLINIK](https://cariklinik.com) - Accessible Healthcare For Everyone 
+- [Donclems Technology](https://www.donclemtech.com) - A leading IT consulting company that fosters connections and drives collaborations.
 
 
 ## Individuals 
@@ -37,3 +38,4 @@ If you are using this template, please, add yourself or your company in this lis
 - Himanshu Balasamanta ([@Himanshu-Balasamanta](https://github.com/Himanshu-Balasamanta))
 - Johan Kasselman ([@joesenova](https://github.com/joesenova))
 - Rishi Latchmepersad ([@rishil321](https://github.com/rishil321))
+- Emmanuel Adekojo ([@Yembot31013](https://github.com/Yembot31013))
