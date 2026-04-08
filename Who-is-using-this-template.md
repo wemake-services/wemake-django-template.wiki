@@ -41,3 +41,4 @@ If you are using this template, please, add yourself or your company in this lis
 - Emmanuel Adekojo ([@Yembot31013](https://github.com/Yembot31013))
 - Eugene Sattarau ([@Satevg](https://github.com/Satevg))
 - Maxim Melnikov ([@Peopl3s/@pylounge](https://github.com/Peopl3s))
+- Alexander Kondratev ([@kondratevdev](https://github.com/kondratevdev))
